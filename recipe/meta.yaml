@@ -3,7 +3,7 @@
 
 package:
   name: r-dbscan
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: aa6d949390fecb6aea231683c50318d7e48f15306888ad2afb156d25f0775808
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
